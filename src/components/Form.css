@@ -1,0 +1,12 @@
+.form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; max-width: 300px; 
+}
+
+.form input { padding: 8px; }
+
+.form button { 
+    padding: 10px; background: #0d6efd; color: white; border: 
+    none; cursor: pointer; 
+}
